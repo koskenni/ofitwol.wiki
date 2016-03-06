@@ -20,3 +20,8 @@ In my opinion, OFITWOL appears to differ from OMORFI in some respects:
 
 ==Present status==
 OFITWOL is in the development stages and it is capable of handling Finnish verbal and nominal inflection. Python scripts for converting entries from ''Nykysuomen sanalista'' (available from http://kaino.kotus.fi/sanat/nykysuomi/) and ''Suomen kielen käänteissanakirja'' (by Tuomo Tuomi, 1980, SKS) to OFITWOL exist at this point, March 6th, 2016.
+
+==Technical details==
+
+[[Morphosyntactic features]]
+
