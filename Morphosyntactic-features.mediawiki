@@ -1,1 +1,4 @@
 =Morphosyntactic features in OFITWOL=
+OFITWOL uses the same abbreviations for morphosyntactic features as the FINTWOL analyser and FINWGEN, i.e. not the same as the OMORFI uses. See: Kimmo Koskenniemi, 1985, ''A system for generating Finnish inflected word-forms'' or Kimmo Koskenniemi, 1983, ''Two-level morphology: A general computational model for word-form recognition and production''.
+
+The method of providing word-forms with appropriate morphosyntactic labels is unusual in order to produce the features at the end and in a systematic order. By using so called flag diacritics, one notes the grammatical feature where it is present, but the aggregation of features are output at the very end of the word-form.
