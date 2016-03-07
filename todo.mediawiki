@@ -1,0 +1,10 @@
+=Things to do=
+
+==Bug fixes and other small things==
+# 
+
+==Requests for new features or other larger things==
+# Add adverbs and other particles to the lexicon.
+
+==Plans or projects==
+# A version of the lexicon without explicit lexemes, only patterns for various inflectional classes. Implementing an entry generator based on this, c.f. a similar feature in GF implemented by Aarne Ranta.
