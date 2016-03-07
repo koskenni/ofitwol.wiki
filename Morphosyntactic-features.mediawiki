@@ -5,4 +5,4 @@ The method of providing word-forms with appropriate morphosyntactic labels is un
 
 The CSV (comma separated values) table ''features.csv'' defines the allowed combinations of the features, their sequencing in the output and  names of the features used in the output.  It can be edited using any program editor (such as Emacs) or with almost any spreadsheet program (by importing as CSV and exporting as CSV).  The format of the table is similar to the ATT representation of finite-state transducers: from, to, label. The names of the states are irrelevant, only the labels are actually visible to the end user. The names used here as labels must be the same as are used in the affix table. If one does not like these labels, one may add a fourth columns for one's favourite names and modify the ''feat2csv.py'' accordingly.
 
-Someone could write a Python script which converts the network defined by the table into DOT language so that it could be represented as a graph.
+Someone could write a Python script which converts the network defined by the table into DOT language so that it could be represented as a graph, c.f http://www.graphviz.org/pdf/dotguide.pdf.
