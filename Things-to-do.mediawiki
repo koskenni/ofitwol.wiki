@@ -4,8 +4,11 @@
 # 
 
 ==Requests for new features or other larger things==
-# Add adverbs and other particles to the lexicon.
-# Modify the existing solution for nouns and adjectives and merge it with the newer implementation of verbs.
 
 ==Plans or projects==
-# A version of the lexicon without explicit lexemes, only patterns for various inflectional classes. Implementing an entry generator based on this, c.f. a similar feature in GF implemented by Aarne Ranta.
+
+===Done==
+# Add adverbs and other particles to the lexicon. -- 2020-04-04: The lexicon now contains nouns, adjectives, verbs, pronouns, numerals (but only the most frequent), adverbs and other particles
+# A version of the lexicon without explicit lexemes, only patterns for various inflectional classes. Implementing an entry generator based on this, c.f. a similar feature in GF implemented by Aarne Ranta.  2020-04-04: The patterns have been written and are in the directory ofi2.
+# Modify the existing solution for nouns and adjectives and merge it with the newer implementation of verbs. 2020-04-04: A completely new version of nouns and adjectives has been created and merged with a new implementation of verbs. Furthermore, it has been augmented with plenty of entries deduced from corpora or manually authored.
+
